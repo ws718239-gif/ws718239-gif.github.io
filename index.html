@@ -9,16 +9,8 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-:root{
-  --bg:#f4f6fb; --surface:#ffffff; --ink:#0f1330; --muted:#5b6180; --line:#e2e6f2;
-  --accent:#3b4bff; --accent-soft:#e9ecff; --warm:#ff6a4d; --mint:#18b98a;
-  --shadow:0 1px 2px rgba(15,19,48,.05),0 12px 32px -12px rgba(15,19,48,.18);
-  --display:'Bricolage Grotesque',system-ui,sans-serif; --body:'DM Sans',system-ui,sans-serif;
-}
-@media (prefers-color-scheme:dark){
-  :root{--bg:#0d1022; --surface:#161a33; --ink:#eef0ff; --muted:#9aa1c7; --line:#252a4d;
-  --accent:#7c88ff; --accent-soft:#1f2550; --shadow:0 12px 32px -12px rgba(0,0,0,.6)}
-}
+:root{--bg:#f4f6fb; --surface:#ffffff; --ink:#0f1330; --muted:#5b6180; --line:#e2e6f2; --accent:#3b4bff; --accent-soft:#e9ecff; --warm:#ff6a4d; --mint:#18b98a; --shadow:0 1px 2px rgba(15,19,48,.05),0 12px 32px -12px rgba(15,19,48,.18); --display:'Bricolage Grotesque',system-ui,sans-serif; --body:'DM Sans',system-ui,sans-serif; }
+@media (prefers-color-scheme:dark){:root{--bg:#0d1022; --surface:#161a33; --ink:#eef0ff; --muted:#9aa1c7; --line:#252a4d; --accent:#7c88ff; --accent-soft:#1f2550; --shadow:0 12px 32px -12px rgba(0,0,0,.6)} }
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;scroll-padding-top:5rem}
 body{font-family:var(--body);background:var(--bg);color:var(--ink);line-height:1.65;-webkit-font-smoothing:antialiased}
@@ -26,7 +18,6 @@ a{color:inherit;text-decoration:none}
 :focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
 .wrap{max-width:1080px;margin:0 auto;padding:0 1.5rem}
 h1,h2,h3{font-family:var(--display);line-height:1.1;letter-spacing:-.02em}
-
 /* Nav */
 header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 82%,transparent);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
 .nav{display:flex;align-items:center;justify-content:space-between;height:4.2rem}
@@ -38,13 +29,10 @@ header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 8
 .links .cta{background:var(--ink);color:var(--bg)}
 .links .cta:hover{background:var(--accent);color:#fff}
 .menu{display:none;background:none;border:1px solid var(--line);color:var(--ink);border-radius:10px;padding:.45rem .7rem;font:inherit;cursor:pointer}
-@media(max-width:720px){
-  .menu{display:block}
-  .links{display:none;position:absolute;top:4.2rem;left:0;right:0;flex-direction:column;align-items:stretch;background:var(--bg);padding:.75rem 1.5rem 1rem;border-bottom:1px solid var(--line)}
-  .links.open{display:flex}
-  .links a{padding:.7rem 1rem}
-}
-
+@media(max-width:720px){.menu{display:block}
+.links{display:none;position:absolute;top:4.2rem;left:0;right:0;flex-direction:column;align-items:stretch;background:var(--bg);padding:.75rem 1.5rem 1rem;border-bottom:1px solid var(--line)}
+.links.open{display:flex}
+.links a{padding:.7rem 1rem} }
 /* Hero */
 .hero{padding:6rem 0 4rem;max-width:46rem}
 .pill{display:inline-flex;align-items:center;gap:.5rem;background:var(--surface);border:1px solid var(--line);border-radius:99px;padding:.35rem .9rem;font-size:.9rem;color:var(--muted);box-shadow:var(--shadow)}
@@ -58,13 +46,11 @@ header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 8
 .btn.main{background:var(--accent);border-color:var(--accent);color:#fff}
 .chips{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:2.2rem}
 .chips span{font-size:.85rem;padding:.3rem .75rem;border-radius:99px;background:var(--accent-soft);color:var(--accent);font-weight:500}
-
 /* Sections */
 section{padding:4.5rem 0}
 .head{margin-bottom:2.2rem;max-width:36rem}
 .head h2{font-size:clamp(1.9rem,4vw,2.7rem);font-weight:800}
 .head p{color:var(--muted);margin-top:.6rem}
-
 /* About */
 .about{display:grid;grid-template-columns:1.3fr 1fr;gap:2rem}
 .card{background:var(--surface);border:1px solid var(--line);border-radius:24px;padding:1.8rem;box-shadow:var(--shadow)}
@@ -74,7 +60,6 @@ section{padding:4.5rem 0}
 .facts dt{font-size:.85rem;color:var(--muted)}
 .facts dd{font-weight:600}
 @media(max-width:760px){.about{grid-template-columns:1fr}}
-
 /* Timeline */
 .tl{display:grid;gap:1.25rem}
 .job{display:flex;flex-direction:column}
@@ -84,7 +69,6 @@ section{padding:4.5rem 0}
 .org{color:var(--accent);font-weight:600;font-size:.98rem}
 .job ul{margin-top:.9rem;padding-left:1.1rem;color:var(--muted)}
 .job li{margin-bottom:.35rem}
-
 /* Projects bento */
 .grid{display:grid;grid-template-columns:repeat(6,1fr);gap:1.1rem}
 .proj{display:flex;flex-direction:column;gap:.6rem;transition:transform .25s,box-shadow .25s}
@@ -97,10 +81,10 @@ section{padding:4.5rem 0}
 .proj p{color:var(--muted);flex:1}
 .tags{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.4rem}
 .tags span{font-size:.8rem;padding:.2rem .65rem;border-radius:99px;border:1px solid var(--line);color:var(--muted);background:var(--bg)}
-.proj-link{display:inline-flex;align-items:center;gap:.35rem;margin-top:.4rem;font-size:.88rem;font-weight:600;color:var(--accent)}
+.proj-links{display:flex;flex-wrap:wrap;gap:.9rem;margin-top:.4rem}
+.proj-link{display:inline-flex;align-items:center;gap:.35rem;font-size:.88rem;font-weight:600;color:var(--accent)}
 .proj-link:hover{text-decoration:underline}
 @media(max-width:760px){.grid{grid-template-columns:1fr}.proj:nth-child(n){grid-column:auto}}
-
 /* Skills */
 .skills{display:grid;grid-template-columns:1.2fr 1fr;gap:1.1rem}
 .sk{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1rem}
@@ -110,7 +94,6 @@ section{padding:4.5rem 0}
 .edu+.edu{margin-top:1.1rem;padding-top:1.1rem;border-top:1px solid var(--line)}
 .edu b{display:block}.edu span{color:var(--muted);font-size:.92rem}
 @media(max-width:760px){.skills{grid-template-columns:1fr}}
-
 /* Contact */
 .contact{text-align:center;background:var(--ink);color:var(--bg);border-radius:32px;padding:4rem 1.5rem;margin:2rem 0 4rem}
 .contact h2{font-size:clamp(2rem,5vw,3.2rem);font-weight:800;margin-bottom:.8rem}
@@ -119,7 +102,6 @@ section{padding:4.5rem 0}
 .contact .btn{border-color:transparent}
 .contact .btn.ghost{background:transparent;border-color:rgba(255,255,255,.3);color:inherit}
 footer{text-align:center;color:var(--muted);font-size:.9rem;padding-bottom:2.5rem}
-
 /* Scroll reveal: one gentle effect for the content blocks only */
 .rv{opacity:0;transform:translateY(16px);transition:opacity .6s,transform .6s}
 .rv.in{opacity:1;transform:none}
@@ -127,151 +109,169 @@ footer{text-align:center;color:var(--muted);font-size:.9rem;padding-bottom:2.5re
 </style>
 </head>
 <body>
-
 <header>
-  <div class="wrap nav">
-    <a href="#top" class="logo">Saiyam Mehta</a>
-    <button class="menu" id="menu" aria-label="Toggle menu" aria-expanded="false">Menu</button>
-    <nav class="links" id="links">
-      <a href="#about">About</a>
-      <a href="#experience">Experience</a>
-      <a href="#projects">Projects</a>
-      <a href="#skills">Skills</a>
-      <a href="#contact" class="cta">Contact</a>
-    </nav>
-  </div>
+<div class="wrap nav">
+<a href="#top" class="logo">Saiyam Mehta</a>
+<button class="menu" id="menu" aria-label="Toggle menu" aria-expanded="false">Menu</button>
+<nav class="links" id="links">
+<a href="#about">About</a>
+<a href="#experience">Experience</a>
+<a href="#projects">Projects</a>
+<a href="#skills">Skills</a>
+<a href="#contact" class="cta">Contact</a>
+</nav>
+</div>
 </header>
 
 <main id="top" class="wrap">
+<div class="hero">
+<div>
+<span class="pill"><b></b>Open to new opportunities</span>
+<h1>Saiyam Mehta<span>builds mobile apps people enjoy using.</span></h1>
+<p>Android & Flutter developer in Ahmedabad, Gujarat. I turn ideas into fast, user-friendly apps, from clean architecture to the App Store and Google Play.</p>
+<div class="btns">
+<a href="#projects" class="btn main">See my work</a>
+<a href="#contact" class="btn">Get in touch</a>
+</div>
+<div class="chips"><span>Flutter</span><span>Kotlin</span><span>Jetpack Compose</span><span>Clean Architecture</span></div>
+</div>
+</div>
 
-  <div class="hero">
-    <div>
-      <span class="pill"><b></b>Open to new opportunities</span>
-      <h1>Saiyam Mehta<span>builds mobile apps people enjoy using.</span></h1>
-      <p>Android & Flutter developer in Ahmedabad, Gujarat. I turn ideas into fast, user-friendly apps, from clean architecture to the App Store and Google Play.</p>
-      <div class="btns">
-        <a href="#projects" class="btn main">See my work</a>
-        <a href="#contact" class="btn">Get in touch</a>
-      </div>
-      <div class="chips"><span>Flutter</span><span>Kotlin</span><span>Jetpack Compose</span><span>Clean Architecture</span></div>
-    </div>
+<section id="about" class="rv">
+<div class="head"><h2>About me</h2></div>
+<div class="about">
+<div class="card">
+<p>I'm a mobile developer with a strong background in Information Technology. I care about apps that are efficient, scalable, and pleasant to use.</p>
+<p>I started with a BCA and then an MSc-IT at Gujarat University. Since then I've worked across native Android and cross-platform Flutter, shipping real products for real users.</p>
+</div>
+<dl class="card facts">
+<div><dt>Location</dt><dd>Ahmedabad, Gujarat</dd></div>
+<div><dt>Focus</dt><dd>Flutter, Android, AI-powered apps</dd></div>
+<div><dt>Play Console</dt><dd>IT Apps Interactive</dd></div>
+</dl>
+</div>
+</section>
 
-  </div>
+<section id="experience" class="rv">
+<div class="head"><h2>Experience</h2></div>
+<div class="tl">
+<article class="card job">
+<div class="when">Dec 2025 – Oct 2026 · Ahmedabad</div>
+<h3>Flutter Developer</h3>
+<div class="org">Adeshwar Marketing & Crew.inc</div>
+<ul>
+<li>Use GetX, BLoC, and Riverpod for state management.</li>
+<li>Deploy apps to the App Store and Google Play, and manage CI/CD pipelines.</li>
+<li>Apply Clean Architecture, build AI-powered features, and integrate Razorpay.</li>
+</ul>
+</article>
+<article class="card job">
+<div class="when">Nov 2021 – Oct 2024 · Ahmedabad</div>
+<h3>Android / Flutter Developer</h3>
+<div class="org">iFlair Web Technologies Pvt Ltd</div>
+<ul>
+<li>Built apps with backend API integration, AdMob and Offerwall, and secure payment gateways.</li>
+<li>Worked with Jetpack Components, MVVM, Google Maps, and Coroutines.</li>
+</ul>
+</article>
+</div>
+</section>
 
-  <section id="about" class="rv">
-    <div class="head"><h2>About me</h2></div>
-    <div class="about">
-      <div class="card">
-        <p>I'm a mobile developer with a strong background in Information Technology. I care about apps that are efficient, scalable, and pleasant to use.</p>
-        <p>I started with a BCA and then an MSc-IT at Gujarat University. Since then I've worked across native Android and cross-platform Flutter, shipping real products for real users.</p>
-      </div>
-      <dl class="card facts">
-        <div><dt>Location</dt><dd>Ahmedabad, Gujarat</dd></div>
-        <div><dt>Focus</dt><dd>Flutter, Android, AI-powered apps</dd></div>
-        <div><dt>Play Console</dt><dd>IT Apps Interactive</dd></div>
-      </dl>
-    </div>
-  </section>
+<section id="projects" class="rv">
+<div class="head"><h2>Projects</h2><p>A few apps I've built recently.</p></div>
+<div class="grid">
+<article class="card proj">
+<div class="proj-top">
+<h3>Paisa Pulse</h3>
+<span class="badge">Live on Play Store</span>
+</div>
+<p>Personal finance, EMI, and product warranty tracking app built for effortless expense and document management.</p>
+<div class="tags"><span>Flutter</span><span>Dart</span><span>SQLite</span></div>
+<div class="proj-links">
+<a class="proj-link" href="https://play.google.com/store/apps/details?id=com.dev.paisapulse" target="_blank" rel="noopener">Google Play ↗</a>
+</div>
+</article>
 
-  <section id="experience" class="rv">
-    <div class="head"><h2>Experience</h2></div>
-    <div class="tl">
-      <article class="card job">
-        <div class="when">Dec 2025 – Oct 2026 · Ahmedabad</div>
-        <h3>Flutter Developer</h3>
-        <div class="org">Adeshwar Marketing & Crew.inc</div>
-        <ul>
-          <li>Use GetX, BLoC, and Riverpod for state management.</li>
-          <li>Deploy apps to the App Store and Google Play, and manage CI/CD pipelines.</li>
-          <li>Apply Clean Architecture, build AI-powered features, and integrate Razorpay.</li>
-        </ul>
-      </article>
-      <article class="card job">
-        <div class="when">Nov 2021 – Oct 2024 · Ahmedabad</div>
-        <h3>Android / Flutter Developer</h3>
-        <div class="org">iFlair Web Technologies Pvt Ltd</div>
-        <ul>
-          <li>Built apps with backend API integration, AdMob and Offerwall, and secure payment gateways.</li>
-          <li>Worked with Jetpack Components, MVVM, Google Maps, and Coroutines.</li>
-        </ul>
-      </article>
-    </div>
-  </section>
+<article class="card proj">
+<div class="proj-top">
+<h3>Grindly</h3>
+<span class="badge">Live</span>
+</div>
+<p>Fitness and workout tracking mobile application with structured routines, progress analytics, and cloud sync.</p>
+<div class="tags"><span>Flutter</span><span>Supabase</span><span>Python</span></div>
+</article>
 
-  <section id="projects" class="rv">
-    <div class="head"><h2>Projects</h2><p>A few apps I've built recently.</p></div>
-    <div class="grid">
-      <article class="card proj">
-        <div class="proj-top">
-          <h3>Paisa Pulse</h3>
-          <span class="badge">Live on Play Store</span>
-        </div>
-        <p>Personal finance, EMI, and product warranty tracking app built for effortless expense and document management.</p>
-        <div class="tags"><span>Flutter</span><span>Dart</span><span>SQLite</span></div>
-        <a class="proj-link" href="https://play.google.com/store/apps/details?id=com.dev.paisapulse" target="_blank" rel="noopener">View on Google Play ↗</a>
-      </article>
-      <article class="card proj">
-        <div class="proj-top">
-          <h3>Grindly</h3>
-          <span class="badge">Live</span>
-        </div>
-        <p>Fitness and workout tracking mobile application with structured routines, progress analytics, and cloud sync.</p>
-        <div class="tags"><span>Flutter</span><span>Supabase</span><span>Python</span></div>
-      </article>
-      <article class="card proj">
-        <h3>Crew App</h3>
-        <p>An AI-powered self-service app where employees manage work, salary, and daily activities.</p>
-        <div class="tags"><span>Flutter</span><span>Golang</span><span>AI</span></div>
-      </article>
-      <article class="card proj">
-        <h3>Gautam Automotive</h3>
-        <p>Supply chain and employee management: purchase orders, material receipt notes, and stock tracking.</p>
-        <div class="tags"><span>Flutter</span><span>PHP</span><span>MySQL</span></div>
-      </article>
-      <article class="card proj">
-        <h3>RxQure</h3>
-        <p>Browse, search, and order medicines and healthcare products in one place, with a cart and secure checkout.</p>
-        <div class="tags"><span>Flutter</span><span>PHP</span><span>MySQL</span></div>
-      </article>
-      <article class="card proj">
-        <h3>Kitcher App</h3>
-        <p>A marketplace for admins, suppliers, and buyers. Buyers can request quotes, buy directly, change orders, and ask for refunds.</p>
-        <div class="tags"><span>Flutter</span><span>PHP</span><span>MySQL</span></div>
-      </article>
-      <article class="card proj">
-        <h3>Faristol App</h3>
-        <p>Connects composers and performers through a membership platform and a marketplace for music scores.</p>
-        <div class="tags"><span>Flutter</span><span>PHP</span><span>MySQL</span></div>
-      </article>
-    </div>
-  </section>
+<article class="card proj">
+<div class="proj-top">
+<h3>Crew App</h3>
+<span class="badge">Live</span>
+</div>
+<p>An AI-powered self-service app where employees manage work, salary, and daily activities.</p>
+<div class="tags"><span>Flutter</span><span>Golang</span><span>AI</span></div>
+<div class="proj-links">
+<a class="proj-link" href="https://play.google.com/store/apps/details?id=com.crew.inc" target="_blank" rel="noopener">Google Play ↗</a>
+<a class="proj-link" href="https://share.google/xCWcAhz4HhaURmmgT" target="_blank" rel="noopener">App Store ↗</a>
+</div>
+</article>
 
-  <section id="skills" class="rv">
-    <div class="head"><h2>Skills & education</h2></div>
-    <div class="skills">
-      <div class="card">
-        <h3>Technical skills</h3>
-        <div class="sk">
-          <span class="core">Flutter</span><span class="core">Dart</span><span class="core">Kotlin</span><span class="core">Jetpack Compose</span>
-          <span>Java</span><span>Android SDK</span><span>GetX</span><span>BLoC</span><span>Riverpod</span><span>Supabase</span><span>Firebase</span>
-        </div>
-      </div>
-      <div class="card">
-        <h3>Education</h3>
-        <div class="edu" style="margin-top:1rem"><b>MSc in Information Technology</b><span>Gujarat University · 2019 – 2021</span></div>
-        <div class="edu"><b>Bachelor of Computer Applications</b><span>Gujarat University · 2016 – 2019</span></div>
-      </div>
-    </div>
-  </section>
+<article class="card proj">
+<h3>Gautam Automotive</h3>
+<p>Supply chain and employee management: purchase orders, material receipt notes, and stock tracking.</p>
+<div class="tags"><span>Flutter</span><span>PHP</span><span>MySQL</span></div>
+</article>
 
-  <section id="contact" class="contact rv">
-    <h2>Have an app idea?</h2>
-    <p>I'm looking for new opportunities. Send me a message and I'll reply soon.</p>
-    <div class="btns">
-      <a class="btn main" href="mailto:saiyammehta5@gmail.com">Email me</a>
-      <button class="btn ghost" id="copy" type="button">Copy email address</button>
-    </div>
-  </section>
+<article class="card proj">
+<div class="proj-top">
+<h3>RxQure</h3>
+<span class="badge">Live</span>
+</div>
+<p>Browse, search, and order medicines and healthcare products in one place, with a cart and secure checkout.</p>
+<div class="tags"><span>Flutter</span><span>PHP</span><span>MySQL</span></div>
+<div class="proj-links">
+<a class="proj-link" href="https://play.google.com/store/apps/details?id=com.rxqure" target="_blank" rel="noopener">Google Play ↗</a>
+</div>
+</article>
+
+<article class="card proj">
+<h3>Kitcher App</h3>
+<p>A marketplace for admins, suppliers, and buyers. Buyers can request quotes, buy directly, change orders, and ask for refunds.</p>
+<div class="tags"><span>Flutter</span><span>PHP</span><span>MySQL</span></div>
+</article>
+
+<article class="card proj">
+<h3>Faristol App</h3>
+<p>Connects composers and performers through a membership platform and a marketplace for music scores.</p>
+<div class="tags"><span>Flutter</span><span>PHP</span><span>MySQL</span></div>
+</article>
+</div>
+</section>
+
+<section id="skills" class="rv">
+<div class="head"><h2>Skills & education</h2></div>
+<div class="skills">
+<div class="card">
+<h3>Technical skills</h3>
+<div class="sk">
+<span class="core">Flutter</span><span class="core">Dart</span><span class="core">Kotlin</span><span class="core">Jetpack Compose</span>
+<span>Java</span><span>Android SDK</span><span>GetX</span><span>BLoC</span><span>Riverpod</span><span>Supabase</span><span>Firebase</span>
+</div>
+</div>
+<div class="card">
+<h3>Education</h3>
+<div class="edu" style="margin-top:1rem"><b>MSc in Information Technology</b><span>Gujarat University · 2019 – 2021</span></div>
+<div class="edu"><b>Bachelor of Computer Applications</b><span>Gujarat University · 2016 – 2019</span></div>
+</div>
+</div>
+</section>
+
+<section id="contact" class="contact rv">
+<h2>Have an app idea?</h2>
+<p>I'm looking for new opportunities. Send me a message and I'll reply soon.</p>
+<div class="btns">
+<a class="btn main" href="mailto:saiyammehta5@gmail.com">Email me</a>
+<button class="btn ghost" id="copy" type="button">Copy email address</button>
+</div>
+</section>
 </main>
 
 <footer>© <span id="yr"></span> Saiyam Mehta</footer>
@@ -282,10 +282,9 @@ menu.addEventListener('click',()=>{const o=links.classList.toggle('open');menu.s
 links.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{links.classList.remove('open');menu.setAttribute('aria-expanded','false')}));
 document.getElementById('yr').textContent=new Date().getFullYear();
 const copy=document.getElementById('copy');
-copy.addEventListener('click',async()=>{
-  try{await navigator.clipboard.writeText('saiyammehta5@gmail.com');copy.textContent='Copied';}
-  catch(e){copy.textContent='saiyammehta5@gmail.com';}
-  setTimeout(()=>copy.textContent='Copy email address',2000);
+copy.addEventListener('click',async()=>{try{await navigator.clipboard.writeText('saiyammehta5@gmail.com');copy.textContent='Copied';}
+catch(e){copy.textContent='saiyammehta5@gmail.com';}
+setTimeout(()=>copy.textContent='Copy email address',2000);
 });
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
 document.querySelectorAll('.rv').forEach(el=>io.observe(el));
