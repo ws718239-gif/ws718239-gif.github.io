@@ -90,11 +90,15 @@ section{padding:4.5rem 0}
 .proj{display:flex;flex-direction:column;gap:.6rem;transition:transform .25s,box-shadow .25s}
 .proj:hover{transform:translateY(-4px)}
 .proj{grid-column:span 2}
-.proj:nth-child(n+4){grid-column:span 3}
+.proj:nth-child(n+7){grid-column:span 6}
+.proj-top{display:flex;align-items:center;justify-content:space-between;gap:.5rem}
+.badge{font-size:.75rem;font-weight:600;padding:.2rem .6rem;border-radius:99px;background:color-mix(in srgb,var(--mint) 15%,transparent);color:var(--mint)}
 .proj h3{font-size:1.4rem}
 .proj p{color:var(--muted);flex:1}
 .tags{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.4rem}
 .tags span{font-size:.8rem;padding:.2rem .65rem;border-radius:99px;border:1px solid var(--line);color:var(--muted);background:var(--bg)}
+.proj-link{display:inline-flex;align-items:center;gap:.35rem;margin-top:.4rem;font-size:.88rem;font-weight:600;color:var(--accent)}
+.proj-link:hover{text-decoration:underline}
 @media(max-width:760px){.grid{grid-template-columns:1fr}.proj:nth-child(n){grid-column:auto}}
 
 /* Skills */
@@ -163,8 +167,8 @@ footer{text-align:center;color:var(--muted);font-size:.9rem;padding-bottom:2.5re
       </div>
       <dl class="card facts">
         <div><dt>Location</dt><dd>Ahmedabad, Gujarat</dd></div>
-        <div><dt>Currently</dt><dd>Flutter Developer, Adeshwar Marketing & Crew.inc</dd></div>
         <div><dt>Focus</dt><dd>Flutter, Android, AI-powered apps</dd></div>
+        <div><dt>Play Console</dt><dd>IT Apps Interactive</dd></div>
       </dl>
     </div>
   </section>
@@ -172,8 +176,8 @@ footer{text-align:center;color:var(--muted);font-size:.9rem;padding-bottom:2.5re
   <section id="experience" class="rv">
     <div class="head"><h2>Experience</h2></div>
     <div class="tl">
-      <article class="card job now">
-        <div class="when">Dec 2025 – Present · Ahmedabad</div>
+      <article class="card job">
+        <div class="when">Dec 2025 – Oct 2026 · Ahmedabad</div>
         <h3>Flutter Developer</h3>
         <div class="org">Adeshwar Marketing & Crew.inc</div>
         <ul>
@@ -197,6 +201,23 @@ footer{text-align:center;color:var(--muted);font-size:.9rem;padding-bottom:2.5re
   <section id="projects" class="rv">
     <div class="head"><h2>Projects</h2><p>A few apps I've built recently.</p></div>
     <div class="grid">
+      <article class="card proj">
+        <div class="proj-top">
+          <h3>Paisa Pulse</h3>
+          <span class="badge">Live on Play Store</span>
+        </div>
+        <p>Personal finance, EMI, and product warranty tracking app built for effortless expense and document management.</p>
+        <div class="tags"><span>Flutter</span><span>Dart</span><span>SQLite</span></div>
+        <a class="proj-link" href="https://play.google.com/store/apps/details?id=com.dev.paisapulse" target="_blank" rel="noopener">View on Google Play ↗</a>
+      </article>
+      <article class="card proj">
+        <div class="proj-top">
+          <h3>Grindly</h3>
+          <span class="badge">Live</span>
+        </div>
+        <p>Fitness and workout tracking mobile application with structured routines, progress analytics, and cloud sync.</p>
+        <div class="tags"><span>Flutter</span><span>Supabase</span><span>Python</span></div>
+      </article>
       <article class="card proj">
         <h3>Crew App</h3>
         <p>An AI-powered self-service app where employees manage work, salary, and daily activities.</p>
@@ -232,7 +253,7 @@ footer{text-align:center;color:var(--muted);font-size:.9rem;padding-bottom:2.5re
         <h3>Technical skills</h3>
         <div class="sk">
           <span class="core">Flutter</span><span class="core">Dart</span><span class="core">Kotlin</span><span class="core">Jetpack Compose</span>
-          <span>Java</span><span>Android SDK</span><span>GetX</span><span>BLoC</span><span>Riverpod</span><span>Firebase</span>
+          <span>Java</span><span>Android SDK</span><span>GetX</span><span>BLoC</span><span>Riverpod</span><span>Supabase</span><span>Firebase</span>
         </div>
       </div>
       <div class="card">
